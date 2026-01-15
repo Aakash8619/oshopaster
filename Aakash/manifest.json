@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Multi-Field Paster",
+  "version": "1.0",
+  "description": "Select multiple fields with Alt+Click and paste into all of them at once using Ctrl+V.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}

@@ -1,0 +1,5 @@
+.multi-paste-selected {
+  outline: 2px solid red !important;
+  box-shadow: 0 0 4px rgba(255, 0, 0, 0.5) !important;
+  transition: outline 0.1s ease-in-out;
+}
